@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.glb binary
+*.webp binary
+*.woff2 binary
+*.jpg binary
+*.png binary
+offline/Vespera.html -diff -text linguist-generated=true
+package-lock.json linguist-generated=true
